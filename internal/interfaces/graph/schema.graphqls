@@ -1,0 +1,12 @@
+# GraphQL schema example
+#
+# https://gqlgen.com/getting-started/
+
+scalar UUID
+
+type Mutation {
+  createPost(title: String!, body: String!): UUID!
+}
+type Query {
+  _empty: String
+}
